@@ -1,0 +1,24 @@
+name: 🔌 Integration question
+description: Ask about integrating droplinked with another platform, payment rail, or chain
+title: "[integration]: "
+labels: ["integration", "question"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Target platform / rail
+      placeholder: "e.g. Stripe Connect, Coinbase x402, Mongolian PSP, Shopify"
+    validations:
+      required: true
+
+  - type: textarea
+    id: usecase
+    attributes:
+      label: What you're trying to do
+    validations:
+      required: true
+
+  - type: textarea
+    id: investigated
+    attributes:
+      label: What you've already tried / read

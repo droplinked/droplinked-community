@@ -1,0 +1,37 @@
+name: ✨ Feature request
+description: Propose a new feature or improvement
+title: "[feature]: "
+labels: ["feature", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea. Tell us about the problem first, the solution second.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem you're solving
+      description: What pain point or limitation does this address? Be specific.
+    validations:
+      required: true
+
+  - type: textarea
+    id: users
+    attributes:
+      label: Who benefits
+      description: Which merchants / affiliates / customers / integrators benefit?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution (optional)
+      description: If you have a specific design in mind, share it. Otherwise skip — we'll explore.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds you're using today?
